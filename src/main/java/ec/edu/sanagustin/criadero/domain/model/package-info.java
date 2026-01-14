@@ -1,0 +1,1 @@
+package ec.edu.sanagustin.criadero.domain.model;
